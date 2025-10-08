@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "name": "asdc",
+      "id": "2",
+      "role": "test"
+    },
+    {
+      "name": "siva",
+      "id": "3",
+      "role": "devops"
+    },
+    {
+      "id": "6588",
+      "name": "sai",
+      "role": "dev"
+    },
+    {
+      "id": "123",
+      "name": "sai",
+      "role": "dev"
+    }
+  ]
+}
